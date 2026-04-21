@@ -1,1 +1,3 @@
 # BulletHellProto
+
+Vídeo con la demostración de [Object Pooling](https://uvggt-my.sharepoint.com/:v:/g/personal/pen22217_uvg_edu_gt/IQDG6KvefdpwS5ohhRxOAGn3AVs283okMKMR3khNtY5hV98?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=84CSaL).
